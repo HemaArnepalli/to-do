@@ -1,0 +1,55 @@
+### User registartion
+POST http://localhost:8000/user-api/user
+Content-Type: application/json
+
+{
+    "username":"test1",
+    "email":"test1@gmail.com",
+    "password":"test1",
+    "todos":[]
+}
+
+### user login
+POST c
+Content-Type: application/json
+
+{
+    "email":"test1@gmail.com",
+    "password":"test1"
+}
+
+### add new task
+PUT http://localhost:8000/user-api/todo/69315d37b13a537c06b5a095
+Content-Type: application/json
+
+{   
+
+    "taskName":"playing",
+    "description":"i play early on this day"
+}
+
+### edit task
+PUT http://localhost:8000/user-api/edit-todo/userid/69315d37b13a537c06b5a095/taskid/69315d7fb13a537c06b5a09f
+Content-Type: application/json
+
+{
+    "taskName":"playing modified",
+    "description":"i play late on this day",
+    "status":"pending"
+}
+
+### set task completed
+PUT http://localhost:8000/user-api/edit-status/userid/69315d37b13a537c06b5a095/taskid/69315d7fb13a537c06b5a09f
+Content-Type: application/json
+
+{
+   
+}
+
+### delete task
+PUT http://localhost:8000/user-api/delete-todo/userid/69315d37b13a537c06b5a095/taskid/69315d7fb13a537c06b5a09f
+Content-Type: application/json
+
+{
+    
+}

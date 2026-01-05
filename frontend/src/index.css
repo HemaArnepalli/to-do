@@ -1,0 +1,8 @@
+/* adding google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+*{
+    font-family: "Arimo", sans-serif;
+}
+
+/* for icons use react-icons  */
